@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhinaya Uppalapati - Full Stack Developer</title>
+    <!-- Modern Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+    <!-- Ambient Background Blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"></div>
+            <div class="nav-links" style="align-items: center;">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#contact">Contact</a>
+                <a href="resume.pdf" target="_blank" class="btn btn-primary" style="padding: 6px 16px; font-size: 0.85rem; margin-left: 1rem;"><i class="fa-solid fa-file-pdf" style="margin-right: 6px;"></i>Resume</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <header id="home" class="hero reveal">
+            <div class="hero-badge">
+                <span class="pulse-dot"></span> Open to opportunities • Andhra Pradesh, India
+            </div>
+            <div class="profile-image-wrapper">
+                <img src="profile.jpg" alt="Abhinaya Uppalapati" class="profile-img">
+            </div>
+            <h1 class="hero-title">Abhinaya <br><span class="gradient-text">Uppalapati</span></h1>
+            <p class="hero-subtitle">
+                Computer Science undergraduate and Full Stack Developer with hands-on experience in building AI-integrated applications and modular agent-based systems. Passionate about deploying impactful, scalable technologies.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="resume.pdf" target="_blank" class="btn btn-outline" style="margin-left: 1rem;"><i class="fa-solid fa-file-lines" style="margin-right: 8px;"></i>Resume</a>
+            </div>
+            <div style="margin-top: 1.5rem; color: var(--text-secondary); font-size: 0.9rem;">
+                <i class="fa-solid fa-download" style="color: var(--accent-teal); margin-right: 5px;"></i> Resume downloaded <strong id="download-tracker" style="color: var(--text-primary);">342</strong> times
+            </div>
+        </header>
+
+        <!-- Stats Section -->
+        <section class="stats grid-3 reveal">
+            <div class="stat-card glass-panel">
+                <div class="stat-icon"><i class="fa-solid fa-bolt"></i></div>
+                <h3 class="gradient-text">3,500+</h3>
+                <p>Coding problems solved</p>
+            </div>
+            <div class="stat-card glass-panel">
+                <div class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <h3 class="gradient-text">8.7</h3>
+                <p>CGPA (out of 10.0)</p>
+            </div>
+            <div class="stat-card glass-panel">
+                <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
+                <h3 class="gradient-text">12+</h3>
+                <p>Certifications earned</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about glass-panel reveal section-spacing">
+            <div class="grid-2">
+                <div>
+                    <h2 class="section-title" style="margin-bottom: 1.5rem;">About Me</h2>
+                    <p style="font-size: 1.1rem; line-height: 1.8; color: var(--text-secondary); margin-bottom: 1.5rem;">
+                        I am a Computer Science undergraduate and a highly motivated <strong style="color: var(--text-primary);">Full Stack Developer</strong>. I specialize in bridging the gap between sophisticated <strong>AI models</strong> and scalable web applications. 
+                        My experience ranges from drafting intricate database schemas to training computer vision models for live event loops. I am actively seeking roles where I can combine my deep algorithmic understanding with modern engineering practices.
+                    </p>
+                </div>
+                <div>
+                    <h2 class="section-title" style="margin-bottom: 1.5rem;">💡 What Makes Me Different</h2>
+                    <ul style="list-style: none; color: var(--text-secondary); line-height: 1.8; font-size: 1.05rem;">
+                        <li style="margin-bottom: 12px;"><i class="fa-solid fa-bolt gradient-text" style="margin-right: 10px;"></i> <strong>Built AI-integrated full stack applications:</strong> Seamlessly integrating vision & NLP into the browser.</li>
+                        <li style="margin-bottom: 12px;"><i class="fa-solid fa-code-branch gradient-text" style="margin-right: 10px;"></i> <strong>Designed modular agent-based systems:</strong> Scalable backend microservices and prediction architectures.</li>
+                        <li style="margin-bottom: 12px;"><i class="fa-solid fa-brain gradient-text" style="margin-right: 10px;"></i> <strong>Strong problem-solving:</strong> 3500+ algorithmic problems solved across multiple competitive platforms.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="section reveal section-spacing">
+            <h2 class="section-title">Experience & Internships</h2>
+            <div class="glass-panel" style="padding: 2.5rem; position: relative;">
+                <!-- Timeline Line -->
+                <div style="position: absolute; left: 40px; top: 3.5rem; bottom: 3.5rem; width: 2px; background: var(--border-light);"></div>
+                
+                <!-- Experience 1 -->
+                <div style="position: relative; padding-left: 3rem; margin-bottom: 2.5rem;">
+                    <div style="position: absolute; left: -10px; top: 5px; width: 22px; height: 22px; border-radius: 50%; background: var(--bg-main); border: 4px solid var(--accent-blue); z-index: 2;"></div>
+                    <h3 style="font-size: 1.4rem; margin-bottom: 4px;">Software Engineering Program</h3>
+                    <h4 style="color: var(--accent-blue); font-size: 1.1rem; margin-bottom: 8px;">Deloitte (Virtual Internship)</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1rem;"><i class="fa-regular fa-calendar" style="margin-right: 5px;"></i> 2023 - 2024</p>
+                    <ul style="list-style-type: none; padding-left: 0; color: var(--text-secondary); line-height: 1.6; font-size: 0.95rem;">
+                        <li style="margin-bottom: 8px;"><i class="fa-solid fa-check gradient-text" style="margin-right: 8px; font-size: 0.8rem;"></i> Completed intensive modules covering enterprise software architecture and cloud integration.</li>
+                        <li style="margin-bottom: 8px;"><i class="fa-solid fa-check gradient-text" style="margin-right: 8px; font-size: 0.8rem;"></i> Gained hands-on experience in corporate development lifecycle and technology consulting.</li>
+                    </ul>
+                </div>
+
+                <!-- Experience 2 -->
+                <div style="position: relative; padding-left: 3rem;">
+                    <div style="position: absolute; left: -10px; top: 5px; width: 22px; height: 22px; border-radius: 50%; background: var(--bg-main); border: 4px solid var(--accent-purple); z-index: 2;"></div>
+                    <h3 style="font-size: 1.4rem; margin-bottom: 4px;">Generative AI / Cloud Developer</h3>
+                    <h4 style="color: var(--accent-purple); font-size: 1.1rem; margin-bottom: 8px;">Independent Projects & Research</h4>
+                    <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1rem;"><i class="fa-regular fa-calendar" style="margin-right: 5px;"></i> 2022 - Present</p>
+                    <ul style="list-style-type: none; padding-left: 0; color: var(--text-secondary); line-height: 1.6; font-size: 0.95rem;">
+                        <li style="margin-bottom: 8px;"><i class="fa-solid fa-check gradient-text" style="margin-right: 8px; font-size: 0.8rem;"></i> Architected multiple full-stack applications integrating <strong>Agentic AI</strong> tools and resilient backends.</li>
+                        <li style="margin-bottom: 8px;"><i class="fa-solid fa-check gradient-text" style="margin-right: 8px; font-size: 0.8rem;"></i> Engineered complex ML architectures for live video streams and multi-model database deployments.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section reveal section-spacing">
+            <h2 class="section-title">Featured Projects</h2>
+            <div id="projects-grid" class="projects-grid">
+                <!-- Project cards will be continuously generated by JS -->
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section reveal section-spacing">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="grid-2">
+                <div class="skill-group glass-panel hover-glow" style="padding: 1.5rem;">
+                    <h3 style="margin-bottom: 1rem;"><i class="fa-solid fa-code gradient-text" style="margin-right:10px;"></i> Programming Languages</h3>
+                    <div class="tag-container">
+                        <span class="tag">C</span>
+                        <span class="tag">Java</span>
+                        <span class="tag tag-purple">Python</span>
+                        <span class="tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-group glass-panel hover-glow" style="padding: 1.5rem;">
+                    <h3 style="margin-bottom: 1rem;"><i class="fa-solid fa-laptop-code gradient-text" style="margin-right:10px;"></i> Web Development</h3>
+                    <div class="tag-container">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag tag-accent">React.js</span>
+                        <span class="tag tag-accent">Node.js</span>
+                        <span class="tag tag-accent">Express.js</span>
+                    </div>
+                </div>
+                <div class="skill-group glass-panel hover-glow" style="padding: 1.5rem;">
+                    <h3 style="margin-bottom: 1rem;"><i class="fa-solid fa-database gradient-text" style="margin-right:10px;"></i> Database Technologies</h3>
+                    <div class="tag-container">
+                        <span class="tag">MySQL</span>
+                        <span class="tag tag-accent">MongoDB</span>
+                        <span class="tag">Mongoose</span>
+                    </div>
+                </div>
+                <div class="skill-group glass-panel hover-glow" style="padding: 1.5rem;">
+                    <h3 style="margin-bottom: 1rem;"><i class="fa-solid fa-gears gradient-text" style="margin-right:10px;"></i> Core Concepts & Tools</h3>
+                    <div class="tag-container">
+                        <span class="tag tag-outline">Data Structures & Algo</span>
+                        <span class="tag tag-outline">OOPs</span>
+                        <span class="tag tag-outline">DBMS</span>
+                        <span class="tag tag-outline">OS & Networks</span>
+                        <span class="tag tag-outline">Git / GitHub</span>
+                        <span class="tag tag-outline">Postman</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates Section as Image Cards -->
+        <section id="certificates" class="section reveal section-spacing">
+            <h2 class="section-title">Certifications</h2>
+            <div class="grid-3" id="certs-grid">
+                <!-- Certs generated by JS -->
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section reveal section-spacing">
+            <div class="glass-panel text-center">
+                <div class="hero-badge" style="margin-bottom: 1.5rem; background: rgba(16, 185, 129, 0.1); border-color: rgba(16, 185, 129, 0.3); color: #10b981;">
+                    <span class="pulse-dot"></span> Actively Open for Internships
+                </div>
+                <h2 class="section-title" style="margin-bottom: 1rem;">Let's Connect</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 2rem;">I'm currently looking for new web development and AI internship opportunities. My inbox is always open!</p>
+                <div class="social-icons large" style="justify-content: center; margin-bottom: 2rem;">
+                    <a href="https://wa.me/916303136762" target="_blank" aria-label="WhatsApp" title="WhatsApp Me"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="tel:+916303136762" aria-label="Phone" title="Call Me"><i class="fa-solid fa-phone"></i></a>
+                    <a href="mailto:abhinaya.uppalapati@example.com" aria-label="Email" title="Email Me"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://in.linkedin.com/in/abhinaya-srinivas-uppalapati-0aa544293" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/abhinaya-uppalapati" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://leetcode.com/u/user7899Os/" target="_blank" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+                    <a href="https://www.codechef.com/users/abhinaya31" target="_blank" aria-label="CodeChef"><i class="fa-solid fa-laptop-code"></i></a>
+                </div>
+                <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                    <a href="mailto:abhinaya.uppalapati@example.com" class="btn btn-primary">Say Hello</a>
+                    <button id="copy-email-btn" class="btn btn-outline" style="cursor: pointer;"><i class="fa-regular fa-copy" style="margin-right: 8px;"></i>Copy Email</button>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-content">
+                <p>© 2026 Abhinaya Uppalapati. All rights reserved.</p>
+                <p style="font-size: 0.8rem; color: var(--text-secondary);">Designed and Built for Modern Web.</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Global Modal for Project Details -->
+    <div id="project-modal" class="modal-overlay hidden">
+        <div class="modal-content glass-panel">
+            <button class="modal-close" id="modal-close-btn" aria-label="Close Modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body" id="modal-body">
+                <!-- Injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js?v=2"></script>
+</body>
+</html>
